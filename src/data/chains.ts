@@ -2605,6 +2605,17 @@ const chains = [
     shortName: "crynux-rh",
   },
   {
+    name: "Crynux on RH",
+    infoURL: "https://crynux.io",
+    chainId: 18896215,
+    nativeCurrency: {
+      name: "Crynux",
+      symbol: "CNX",
+      decimals: 18,
+    },
+    chain: "ETH",
+  },
+  {
     name: "DBK Chain",
     infoURL: "https://docs.dbkchain.io",
     chainId: 20240603,
@@ -2627,6 +2638,17 @@ const chains = [
     },
     chain: "ETH",
     shortName: "bb84",
+  },
+  {
+    name: "BB84",
+    infoURL: "https://bb84.com",
+    chainId: 42069000,
+    nativeCurrency: {
+      name: "Ether",
+      symbol: "ETH",
+      decimals: 18,
+    },
+    chain: "ETH",
   },
   {
     name: "Aquachain",
