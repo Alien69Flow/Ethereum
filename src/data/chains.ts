@@ -216,18 +216,6 @@ const chains = [
     shortName: "primuschain",
   },
   {
-    name: "POA Network Core",
-    infoURL: "https://poa.network",
-    chainId: 99,
-    nativeCurrency: {
-      name: "POA Network Core Ether",
-      symbol: "POA",
-      decimals: 18,
-    },
-    chain: "POA",
-    shortName: "poa",
-  },
-  {
     name: "EtherInc",
     infoURL: "https://einc.io",
     chainId: 101,
@@ -358,18 +346,6 @@ const chains = [
     },
     chain: "SWAN",
     shortName: "Swan",
-  },
-  {
-    name: "Kroma",
-    infoURL: "https://kroma.network",
-    chainId: 255,
-    nativeCurrency: {
-      name: "Ether",
-      symbol: "ETH",
-      decimals: 18,
-    },
-    chain: "ETH",
-    shortName: "kroma",
   },
   {
     name: "High Performance Blockchain",
@@ -1728,18 +1704,6 @@ const chains = [
     shortName: "reddio",
   },
   {
-    name: "Memento Mainnet",
-    infoURL: "",
-    chainId: 51888,
-    nativeCurrency: {
-      name: "Ether",
-      symbol: "ETH",
-      decimals: 18,
-    },
-    chain: "Memento",
-    shortName: "memento-mainnet",
-  },
-  {
     name: "Regulated Layer One",
     infoURL: "https://rl1.network",
     chainId: 53147,
@@ -2689,6 +2653,30 @@ const chains = [
     },
     chain: "ETH",
     shortName: "opcelestia-raspberry",
+  },
+  {
+    name: "Umbra Mainnet Stealth",
+    infoURL: "",
+    chainId: 201400007,
+    nativeCurrency: {
+      name: "Ether",
+      symbol: "ETH",
+      decimals: 18,
+    },
+    chain: "USM",
+    shortName: "umbra-mainnet",
+  },
+  {
+    name: "Memento Mainnet",
+    infoURL: "https://mementoblockchain.com",
+    chainId: 886229927,
+    nativeCurrency: {
+      name: "Ether",
+      symbol: "ETH",
+      decimals: 18,
+    },
+    chain: "Memento",
+    shortName: "memento",
   },
   {
     name: "Ancient8",
